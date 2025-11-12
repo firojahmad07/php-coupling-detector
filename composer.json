@@ -1,0 +1,34 @@
+{
+    "name": "spygar/php-coupling-detector",
+    "description": "Detect all the coupling issues of your project with respect to the coupling rules you have defined.",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Spygar software pvt ltd <info@spygar.com>",
+            "homepage": "http://www.spygar.com"
+        }
+    ],
+    "require": {
+        "php": "^7.2||8.0.*",
+        "friendsofphp/php-cs-fixer": "^2.1||^3.0",
+        "symfony/event-dispatcher": "^4.4||^5.0",
+        "symfony/finder": "^4.4||^5.0",
+        "symfony/console": "^4.4||^5.0",
+        "symfony/filesystem": "^4.4||^5.0"
+    },
+    "require-dev": {
+        "phpspec/phpspec": "^6.0",
+        "phpstan/phpstan": "^0.12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Spygar\\CouplingDetector\\": "src/"
+        }
+    },
+    "bin": ["bin/php-coupling-detector"],
+    "extra": {
+        "branch-alias": {
+            "dev-master": "1.0.x-dev"
+        }
+    }
+}

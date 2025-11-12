@@ -1,0 +1,4 @@
+suites:
+    default:
+        namespace: Spygar\CouplingDetector
+        psr4_prefix: Spygar\CouplingDetector
