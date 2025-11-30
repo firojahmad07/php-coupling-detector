@@ -115,7 +115,7 @@ class RuleChecker
     /**
      * Checks if a token fits a "only" rule or not.
      */
-    private function doesTokenRespectOnlyRule(RuleInterface $rule, $token): bool
+    private function doesTokenRespectOnlyRule(RuleInterface $rule, string $token): bool
     {
         $fitRuleRequirements = false;
         foreach ($rule->getRequirements() as $req) {
